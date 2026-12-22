@@ -1,16 +1,26 @@
-# TD1002c-Heat-Transfer-Analysis
-MATLAB script to analyze temperature distribution across an extended surface module (TD1002c) for power levels from 2.0W to 10.0W.
+# Extended Surface Heat Transfer Analysis (TD1002C)
 
-# Extended Surface Heat Transfer Analysis (TD1002c)
+MATLAB model of the temperature distribution along a cylindrical
+brass rod, compared with thermocouple data at five power levels
+(2.0 W to 10.0 W).
 
-MATLAB implementation for analyzing temperature distribution across an extended surface module (TD1002c) under various power levels (2.0W to 10.0W).
+## Method
 
-## Overview
-This project models heat transfer through a cylindrical brass rod using analytical solutions (hyperbolic cosine model) and compares them with experimental thermocouple data.
+- Analytical fin solution with an adiabatic tip (hyperbolic cosine).
+- Natural convection coefficient for a horizontal cylinder in air.
+- Radiation coefficient from the Stefan-Boltzmann law.
 
-- **Convective & Radiative Heat Transfer ($h_c$, $h_r$)** calculated dynamically.
-- **Experimental Data Validation**
-- **Automated Plot Generation** for each power level.
+## Results
+
+The model matches the experimental temperatures within 3.5 K
+across all five power levels.
+
+![Temperature at 10 W](Surface%20Temperatures%20Along%20the%20Bar%20at%2010.0%20W.jpeg)
 
 ## Requirements
-- MATLAB R2020b or newer
+
+- MATLAB R2021a or newer
+
+## Author
+
+Carlos I. Medina Rodríguez
