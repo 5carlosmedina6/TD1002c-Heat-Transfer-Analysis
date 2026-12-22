@@ -15,7 +15,7 @@ brass rod, compared with thermocouple data at five power levels
 The model matches the experimental temperatures within 3.5 K
 across all five power levels.
 
-
+![Temperature at 10 W](Surface%20Temperatures%20Along%20the%20Bar%20at%2010.0%20W.jpeg)
 
 ## Requirements
 
