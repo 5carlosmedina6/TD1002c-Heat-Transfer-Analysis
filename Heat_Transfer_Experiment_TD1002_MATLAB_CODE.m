@@ -3,7 +3,7 @@
 
 %Data
 
-k = 125; % w/mK
+k = 125*1000; % 125 W/(m*K)
 p = 31.4; %mm %Perimeter
 A = 78.5; %mm^2 %Area
 %D = 10; %mm
@@ -16,11 +16,11 @@ Ta = 71; %(Temperature Ambient F)
 
 %Power 2.0W
 
-D = 10; %mm
+D = 10/1000; %m
 Ta_k = 294.8167; %K
 Tmean = (305.35 + 301.85 + 299.35 + 297.85 + 296.75 + 296.05 + 295.55)/7; %Average in K
-hc = 1.32*((Tmean - Ta_k)^0.25 / (D));
-hr = (5.387*10^-8)*((Tmean^4)-(Ta_k^4))/((Tmean)-(Ta_k^4));
+hc = 1.32*((Tmean - Ta_k)/D)^0.25; %natural convection in air around a horizontal cylinder
+hr = (5.387*10^-8)*((Tmean^4)-(Ta_k^4))/(Tmean - Ta_k);
 T1 = 305.35; %K
 h = hc + hr;
 m = sqrt((h*p)/(k*A));
@@ -45,8 +45,8 @@ hold off
 %Power 4.0W
 
 Tmean = (313.35 + 307.25 + 302.95 + 300.55 + 298.75 + 297.75 + 297.05)/7; %Average in K
-hc = 1.32*((Tmean - Ta_k)^0.25 / (D));
-hr = (5.387*10^-8)*((Tmean^4)-(Ta_k^4))/((Tmean)-(Ta_k^4));
+hc = 1.32*((Tmean - Ta_k)/D)^0.25;
+hr = (5.387*10^-8)*((Tmean^4)-(Ta_k^4))/(Tmean - Ta_k);
 T1 = 313.35; %K
 h = hc + hr;
 m = sqrt((h*p)/(k*A));
@@ -70,8 +70,8 @@ hold off
 %Power 6.0W
 
 Tmean = (323.55 + 314.35 + 307.85 + 304.25 + 301.65 + 300.05 + 299.05)/7; %Average in K
-hc = 1.32*((Tmean - Ta_k)^0.25 / (D));
-hr = (5.387*10^-8)*((Tmean^4)-(Ta_k^4))/((Tmean)-(Ta_k^4));
+hc = 1.32*((Tmean - Ta_k)/D)^0.25;
+hr = (5.387*10^-8)*((Tmean^4)-(Ta_k^4))/(Tmean - Ta_k);
 T1 = 323.55; %K
 h = hc + hr;
 m = sqrt((h*p)/(k*A));
@@ -95,8 +95,8 @@ hold off
 %Power 8.0W
 
 Tmean = (334.15 + 321.95 + 313.45 + 308.65 + 305.05 + 302.95 + 301.65)/7; %Average in K
-hc = 1.32*((Tmean - Ta_k)^0.25 / (D));
-hr = (5.387*10^-8)*((Tmean^4)-(Ta_k^4))/((Tmean)-(Ta_k^4));
+hc = 1.32*((Tmean - Ta_k)/D)^0.25;
+hr = (5.387*10^-8)*((Tmean^4)-(Ta_k^4))/(Tmean - Ta_k);
 T1 = 334.15; %K
 h = hc + hr;
 m = sqrt((h*p)/(k*A));
@@ -120,8 +120,8 @@ hold off
 %Power 10.0W
 
 Tmean = (343.15 + 328.25 + 317.75 + 311.95 + 307.55 + 305.05 + 303.35)/7; %Average in K
-hc = 1.32*((Tmean - Ta_k)^0.25 / (D));
-hr = (5.387*10^-8)*((Tmean^4)-(Ta_k^4))/((Tmean)-(Ta_k^4));
+hc = 1.32*((Tmean - Ta_k)/D)^0.25;
+hr = (5.387*10^-8)*((Tmean^4)-(Ta_k^4))/(Tmean - Ta_k);
 T1 = 343.15; %K
 h = hc + hr;
 m = sqrt((h*p)/(k*A));
